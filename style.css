@@ -1,0 +1,52 @@
+/*سلايد شو*/
+.slidesshocotainer{
+    max-width: 1000px;
+    position: relative;
+    margin: 20px auto;
+}
+
+.slides{
+    display:none;
+    width: 100%;
+    border-redius:10px;
+}
+body{
+    font-family:arial;
+    text-align:center;
+    background-color:rgb(218, 222, 225);
+}
+header{
+    background-color:aqua;
+    padding: 20px;
+    color:
+}
+nav a{
+    margin: px;
+    text-decoration: none;
+    color:blanchedalmond;
+    font-weight: bold;
+}
+img {
+    margin: 15px;
+    border-radius: 10px;
+}
+button {
+    background-color: rgb(236, 232, 232);
+    color:rgb(233, 222, 222);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+footer {
+    background-color: antiquewhite;
+    padding: 20xp;
+    color:aqua;
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+
+
+
